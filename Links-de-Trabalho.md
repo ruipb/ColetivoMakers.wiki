@@ -2,6 +2,7 @@
 
 * [sensor de proximidade + fitas LED não endereçáveis]
 1. https://www.makerhero.com/blog/como-usar-os-dacs-do-esp32/?srsltid=AfmBOopXcfQaU8lCVaymlxI1HpnRpfGsOPy9bcmCdqFi8-9fje_2RSq8
+1. https://electronicsclub.info/leds.htm#:~:text=For%20standard%205mm%20diameter%20LEDs,current%20in%20mA%20by%201000.
 
 
 
